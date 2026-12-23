@@ -7,4 +7,4 @@
 **One place the AI was wrong:** the first version of `analysis.py` crashed, because DuckDB saved money columns as Decimal and pandas could not subtract them from floats. Found by running the script; fixed by casting the columns to DOUBLE in `clean.py`.
 
 **My own checks** (add only what you really did):
-- 
+- I filtered the dashboard to 00-04 night and matched orders (29,343) and margin (-21.52) with outputs/answers.md.
